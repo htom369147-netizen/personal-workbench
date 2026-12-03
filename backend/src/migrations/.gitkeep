@@ -1,0 +1,13 @@
+# 数据库迁移目录（规则卡第 4 条）
+#
+# 以后凡是建表、改表结构，必须在本目录新增迁移文件，且必须支持回滚。
+# 文件命名约定（时间戳保证按顺序执行）：
+#   20261016100000_create_user_table.js
+#
+# 每个迁移文件导出：
+#   export async function up(db)   { /* 建表 / 改表 */ }
+#   export async function down(db) { /* 撤销 up 所做的改动 */ }
+#
+# 执行与回滚命令（随第一个迁移文件一起落地到 package.json，详见根 README）：
+#   npm run migrate            # 执行所有未应用的迁移
+#   npm run migrate:rollback   # 回滚最近一次迁移

@@ -1,0 +1,28 @@
+# 依赖目录（npm install 会重新生成，不入库）
+**/node_modules/
+
+# 前端构建产物
+**/dist/
+
+# 环境变量（可能含密码/密钥，绝不入库；只保留 .env.example）
+**/.env
+
+# 部署时临时使用的 GitHub Token 文件
+.github-token.txt
+
+# 日志
+*.log
+npm-debug.log*
+
+# 以后可能用到的本地数据库文件
+*.sqlite
+*.sqlite-journal
+*.db
+
+# 本地数据文件（日记等个人数据，不入库）
+backend/data/
+
+# 系统/编辑器杂项
+.DS_Store
+Thumbs.db
+.idea/
